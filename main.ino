@@ -1,7 +1,7 @@
 // Looja: Tarmo Kasak
 // Kuupaev: 28.11.2026
 // Teema :Ruloo Kood arduiinole
-//
+// Kirjeldus: See on koik naidiskood ja demo arduiinole.
 //
 
 #include <Wire.h>
